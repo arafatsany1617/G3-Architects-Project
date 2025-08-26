@@ -78,6 +78,13 @@ main > section{
     text-decoration: none;
     font-weight: 500;
 }
+.nav-link:hover{
+    color: #FF900E;
+    transition: .3s;
+}
+.nav-link.active{
+    border-bottom: 2px solid #FF900E;
+}
 
 .navbar, .banner{
     max-width: 1440px;
