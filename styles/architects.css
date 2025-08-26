@@ -208,6 +208,29 @@ main > section{
         filter: grayscale(100%);
     }
 
+    /* footer section */
+
+    .footer-section{
+        width: 1400px;
+        height: 100px;
+        text-align: center;
+        margin-top: 130px;
+    }
+
+    .footer{
+        width: 1200px;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: auto;
+        margin-top: 130px;
+        margin-bottom: 50px;
+        border-radius: 10px;
+        font-family: "Edu NSW ACT Cursive", cursive;
+    }
+
 
 /* responsive media query */
 @media screen and (max-width: 576px) {
@@ -236,6 +259,19 @@ main > section{
     #experience-badage{
         margin-top: 20px;
         margin-left: 20px;
+    }
+    .footer{
+        width: 450px;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: auto;
+        margin-top: 130px;
+        margin-bottom: 50px;
+        border-radius: 10px;
+        line-height: 30px;
     }
 }
 
